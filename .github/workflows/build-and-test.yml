@@ -9,7 +9,7 @@ jobs:
           node-version: [26.x]
     services:
       postgres:
-        image: postgres:17
+        image: postgres:18
         env:
           POSTGRES_USER: postgres
           POSTGRES_PASSWORD: postgres
