@@ -116,7 +116,7 @@ autobahn==26.11.2  # daphne
 daphne==4.2.3
 
 channels==4.3.2
-redis[hiredis]==8.1.0
+redis[hiredis]==8.2.1
 channels-redis==4.3.0
 
 django-treebeard==7.0.3
